@@ -10,7 +10,7 @@ Seamlessly sync your Kindle highlights and notes to your favorite platforms thro
 Unearthed is a comprehensive reading ecosystem that helps you capture, organise, and connect your reading insights across multiple platforms. The ecosystem includes:
 
 - **[Unearthed Local](https://unearthed.app/local)** - Self-hosted desktop application (no subscription)
-- **Unearthed Online** ([unearthed.app](https://unearthed.app)) - Cloud-based service with AI-powered (opt in) features
+- **Unearthed Online** ([unearthed.app](https://unearthed.app)) - Cloud-based highlight library and integrations
 - **Browser Extension** (this extension) - Allows for auto sync
 - **Obsidian Plugin** - Syncs to your Obsidian vault
 - **KOReader Plugin** - Syncs highlights from KOReader devices and merges them
@@ -35,10 +35,9 @@ Once your Kindle data is in Unearthed, you can sync it to:
 ### Advanced Features (Unearthed Online)
 
 - **Daily Reflections** - Receive curated highlights via email or in your daily notes
-- **Read analysis** - Automatically extract themes, ideas, blind spots from your highlights
 - **Interactive Graph View** - Visualize connections between books, highlights, and tags
 - **Custom Templates** - Format how books and highlights appear in your target platforms
-- **Tag Management** - Manually or automatically tag highlights to connect ideas
+- **Tag Management** - Tag highlights and apply an existing tag wherever its name appears in quotes or notes
 
 ## How It Works ('Unearthed Online' specific)
 
